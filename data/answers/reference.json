@@ -1,0 +1,38 @@
+{
+ "wilde": [
+  {
+   "book": "A Woman of No Importance",
+   "text": "There is no secret of life. Life's aim, if it has one, is simply to be always looking for temptations. There are not nearly enough. I sometimes pass a whole day without coming across a single one. It is quite dreadful. It makes one so nervous about the future."
+  },
+  {
+   "book": "The Importance of Being Earnest",
+   "text": "The truth is rarely pure and never simple. Modern life would be very tedious if it were either, and modern literature a complete impossibility!"
+  },
+  {
+   "book": "An Ideal Husband",
+   "text": "My father told me to go to bed an hour ago. I don't see why I shouldn't give you the same advice. I always pass on good advice. It is the only thing to do with it. It is never of any use to oneself."
+  },
+  {
+   "book": "The Picture of Dorian Gray",
+   "text": "My dear boy, anybody can be good in the country. There are no temptations there. That is the reason why people who live out of town are so absolutely uncivilized. Civilization is not by any means an easy thing to attain to. There are only two ways by which man can reach it. One is by being cultured, the other by being corrupt. Country people have no opportunity of being either, so they stagnate."
+  }
+ ],
+ "twain": [
+  {
+   "book": "Mark Twain's Speeches",
+   "text": "I have never taken any exercise, except sleeping and resting, and I never intend to take any. Exercise is loathsome. And it cannot be any benefit when you are tired; and I was always tired. But let another person try my way, and see where he will come out. I desire now to repeat and emphasise that maxim: We can't reach old age by another man's road. My habits protect my life, but they would assassinate you."
+  },
+  {
+   "book": "Mark Twain's Speeches",
+   "text": "I stole it out of a farmer's wagon while he was waiting on another customer. \"Stole\" is a harsh term. I withdrew—I retired that watermelon. I carried it to a secluded corner of a lumber-yard. I broke it open. It was green—the greenest watermelon raised in the valley that year."
+  },
+  {
+   "book": "Roughing It",
+   "text": "The next morning, bright and early, we took a hasty breakfast, and hurried to the starting-place. Then an inconvenience presented itself which we had not properly appreciated before, namely, that one cannot make a heavy traveling trunk stand for twenty-five pounds of baggage —because it weighs a good deal more. But that was all we could take —twenty-five pounds each. So we had to snatch our trunks open, and make a selection in a good deal of a hurry. We put our lawful twenty-five pounds apiece all in one valise, and shipped the trunks back to St. Louis again."
+  },
+  {
+   "book": "The Innocents Abroad",
+   "text": "So we searched high and low, for a matter of two hours, but never a barber-shop could we see. We saw only wig-making establishments, with shocks of dead and repulsive hair bound upon the heads of painted waxen brigands who stared out from glass boxes upon the passer-by with their stony eyes and scared him with the ghostly white of their countenances. We shunned these signs for a time, but finally we concluded that the wig-makers must of necessity be the barbers as well, since we could find no single legitimate representative of the fraternity. We entered and asked, and found that it was even so."
+  }
+ ]
+}

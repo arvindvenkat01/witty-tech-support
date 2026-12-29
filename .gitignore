@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+data/books/
+data/questions/
+voices/
+colab_bundle.zip
+*.tmp
+*.mov
+*.mp4

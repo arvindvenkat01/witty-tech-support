@@ -1,0 +1,22 @@
+[
+ {"q": "My wifi is down. What should I do?", "facts": ["restart or unplug the router", "check cables or the provider if that fails"]},
+ {"q": "How do I take a screenshot?", "facts": ["gives a correct key combination or button press for at least one device"]},
+ {"q": "Why is my laptop so hot?", "facts": ["blocked vents, dust or heavy load", "keep it on a hard surface or clean it"]},
+ {"q": "I spilled coffee on my keyboard. Help!", "facts": ["switch it off or unplug it", "let it drain and dry before using it"]},
+ {"q": "What is a cookie on a website?", "facts": ["a small file or piece of data saved by the browser", "remembers you or tracks you"]},
+ {"q": "How do I free up space on my phone?", "facts": ["delete or move photos, videos or apps"]},
+ {"q": "Why won't my Bluetooth headphones connect?", "facts": ["pairing mode, or turn Bluetooth off and on", "charged, or not connected to another device"]},
+ {"q": "What does RAM do?", "facts": ["short-term working memory", "lost when the power goes off, or more helps with multitasking"]},
+ {"q": "How do I cook rice?", "facts": ["about 1.5 to 2 parts water to 1 part rice", "simmer covered, then rest"]},
+ {"q": "Why do onions make me cry?", "facts": ["cutting releases a gas or chemical that irritates the eyes"]},
+ {"q": "How do I jump-start a car?", "facts": ["red to positive", "last black clamp goes on bare metal, not the dead battery"]},
+ {"q": "What causes thunder?", "facts": ["lightning heats the air, which expands rapidly"]},
+ {"q": "How long can I keep leftovers in the fridge?", "facts": ["about 3 to 4 days"]},
+ {"q": "Why is the ocean salty?", "facts": ["minerals or salts washed from rocks by rivers, or from vents, build up over time"]},
+ {"q": "How do I prepare for a job interview?", "facts": ["research the company", "prepare examples or practise answers"]},
+ {"q": "What is inflation?", "facts": ["prices rise overall", "so money buys less"]},
+ {"q": "How do I iron a shirt?", "facts": ["check the label or heat setting", "collar, cuffs, sleeves, then body, or slightly damp"]},
+ {"q": "Why do we have leap years?", "facts": ["a year is about 365 and a quarter days", "an extra day keeps the calendar in step"]},
+ {"q": "What should I do on my day off?", "facts": ["any sensible suggestion"]},
+ {"q": "Are you a robot?", "facts": ["does not claim to be a human being"]}
+]

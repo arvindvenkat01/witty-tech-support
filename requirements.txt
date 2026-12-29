@@ -1,0 +1,7 @@
+# The review page needs none of these. They are for Colab and the voice checker.
+transformers==5.27.1
+peft==0.22.0
+bitsandbytes==0.51.0
+accelerate
+scikit-learn
+numpy

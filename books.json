@@ -1,0 +1,33 @@
+{
+  "_note": "Every book is on Project Gutenberg. 'check' must appear in the title Gutenberg returns, or the book is skipped. 'mirror' is a fallback copy on GitHub (GITenberg). 'kind' decides how passages are cut. 'holdout': true keeps a book out of training so the voice checker can be tested on it. 'cap' limits how many passages come from drier books.",
+  "wilde": [
+    {"id": 844, "title": "The Importance of Being Earnest", "check": "earnest", "kind": "play", "mirror": "The-Importance-of-Being-Earnest--A-Trivial-Comedy-for-Serious-People_844"},
+    {"id": 885, "title": "An Ideal Husband", "check": "ideal husband", "kind": "play", "mirror": "An-Ideal-Husband_885"},
+    {"id": 790, "title": "Lady Windermere's Fan", "check": "windermere", "kind": "play", "mirror": "Lady-Windermere-s-Fan_790"},
+    {"id": 854, "title": "A Woman of No Importance", "check": "no importance", "kind": "play", "mirror": "A-Woman-of-No-Importance_854"},
+    {"id": 174, "title": "The Picture of Dorian Gray", "check": "dorian gray", "kind": "novel", "mirror": "The-Picture-of-Dorian-Gray_174"},
+    {"id": 773, "title": "Lord Arthur Savile's Crime and Other Stories", "check": "savile", "kind": "novel", "holdout": true, "mirror": "Lord-Arthur-Savile-s-Crime--The-Portrait-of-Mr.-W.H.-and-Other-Stories_773"},
+    {"id": 887, "title": "Intentions", "check": "intentions", "kind": "essay", "mirror": "Intentions_887"},
+    {"id": 1017, "title": "The Soul of Man", "check": "soul of man", "kind": "essay", "mirror": "The-Soul-of-Man-under-Socialism_1017", "cap": 120},
+    {"id": 902, "title": "The Happy Prince and Other Tales", "check": "happy prince", "kind": "novel", "mirror": "The-Happy-Prince-and-Other-Tales_902"},
+    {"id": 774, "title": "Essays and Lectures", "check": "essays and lectures", "kind": "essay", "mirror": "Essays-and-Lectures_774", "cap": 60},
+    {"id": 14062, "title": "Miscellanies", "check": "miscellanies", "kind": "essay", "mirror": "Miscellanies_14062", "cap": 60},
+    {"id": 14240, "title": "Reviews", "check": "reviews", "kind": "essay", "mirror": "Reviews_14240", "cap": 120}
+  ],
+  "twain": [
+    {"id": 3177, "title": "Roughing It", "check": "roughing it", "kind": "memoir", "mirror": "Roughing-It_3177", "cap": 200},
+    {"id": 3176, "title": "The Innocents Abroad", "check": "innocents abroad", "kind": "memoir", "mirror": "The-Innocents-Abroad_3176", "cap": 200},
+    {"id": 245, "title": "Life on the Mississippi", "check": "mississippi", "kind": "memoir", "mirror": "Life-on-the-Mississippi_245", "cap": 150},
+    {"id": 119, "title": "A Tramp Abroad", "check": "tramp abroad", "kind": "memoir", "holdout": true, "mirror": "A-Tramp-Abroad_119"},
+    {"id": 2895, "title": "Following the Equator", "check": "equator", "kind": "memoir", "mirror": "Following-the-Equator--A-Journey-Around-the-World_2895", "cap": 150},
+    {"id": 3189, "title": "Sketches New and Old", "check": "sketches new and old", "kind": "memoir", "mirror": "Sketches-New-and-Old_3189"},
+    {"id": 3188, "title": "Mark Twain's Speeches", "check": "speeches", "kind": "memoir", "mirror": "Mark-Twain-s-Speeches_3188"},
+    {"id": 3250, "title": "How to Tell a Story and Other Essays", "check": "how to tell a story", "kind": "memoir", "mirror": "How-to-Tell-a-Story-and-Other-Essays_3250"},
+    {"id": 2572, "title": "On the Decay of the Art of Lying", "check": "art of lying", "kind": "memoir", "mirror": "On-the-Decay-of-the-Art-of-Lying_2572"},
+    {"id": 142, "title": "The $30,000 Bequest and Other Stories", "check": "30,000 bequest", "kind": "memoir", "mirror": "The--30-000-Bequest-and-Other-Stories_142"},
+    {"id": 1892, "title": "Extracts from Adam's Diary", "check": "adam's diary", "kind": "memoir", "mirror": "Extracts-from-Adam-s-Diary-translated-from-the-original-ms._1892"},
+    {"id": 19484, "title": "Editorial Wild Oats", "check": "wild oats", "kind": "memoir", "mirror": "Editorial-Wild-Oats_19484"},
+    {"id": 3192, "title": "The Curious Republic of Gondour", "check": "gondour", "kind": "memoir", "mirror": "The-Curious-Republic-of-Gondour-and-Other-Whimsical-Sketches_3192"},
+    {"id": 70, "title": "What Is Man? and Other Essays", "check": "what is man", "kind": "memoir", "mirror": "What-Is-Man--and-Other-Essays_70"}
+  ]
+}

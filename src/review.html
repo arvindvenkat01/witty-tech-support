@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review answers</title>
+<style>
+:root{--ink:#1d2a2b;--soft:#51605c;--paper:#eef1ec;--card:#fff;--line:#c4cdc6;--wilde:#1f6f5c;--twain:#a4471c;--v:var(--wilde)}
+body[data-a=twain]{--v:var(--twain)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;padding:14px 24px;background:var(--card);border-bottom:1px solid var(--line)}
+header strong{font-size:18px}.tabs{display:flex;gap:6px}#count{color:var(--soft);font-variant-numeric:tabular-nums}
+button{font:600 15px system-ui,sans-serif;padding:10px 16px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--ink)}button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--v);outline-offset:2px}#pack{margin-left:auto}
+main{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;max-width:1120px;margin:0 auto;padding:32px 24px}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}#pack{margin-left:0}}
+h1{font:400 30px/1.25 Georgia,serif;margin:4px 0 16px;text-wrap:balance}.who{color:var(--v);font-weight:700}
+textarea{width:100%;min-height:230px;padding:20px;font:19px/1.6 Georgia,serif;color:inherit;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--v);border-radius:8px;resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.keep{background:var(--v);border-color:var(--v);color:#fff}
+#note{min-height:24px;margin-top:12px;color:var(--soft);font-size:15px}
+aside h2{font-size:16px;margin:0 0 4px}aside p{margin:0;color:var(--soft);font-size:15px}
+figure{margin:18px 0 0;padding-top:16px;border-top:1px solid var(--line)}blockquote{margin:0;font:16px/1.55 Georgia,serif}figcaption{margin-top:6px;color:var(--soft);font-size:14px}
+</style></head><body>
+<header><strong>Is it fun, and does it answer the question?</strong>
+<div class="tabs"><button data-t="wilde">Wilde</button><button data-t="twain">Twain</button></div>
+<span id="count"></span><button id="pack">Pack for Colab</button></header>
+<main><section><div><span class="who" id="who"></span> <span id="state"></span></div><h1 id="q"></h1>
+<textarea id="a" aria-label="Answer, edit it here" spellcheck="true"></textarea>
+<div class="row"><button class="keep" id="keep">Keep</button><button id="bin">Bin</button><button id="undo">Undo my edits</button><button id="prev">Back</button><button id="next">Skip</button></div>
+<div id="note" role="status"></div></section>
+<aside><h2>The real thing</h2><p id="refnote"></p><div id="ref"></div></aside></main>
+<script>
+const $=i=>document.getElementById(i);let D,tab='wilde',at=0;
+const mine=()=>D.rows.filter(r=>r.author==tab),cap=s=>s[0].toUpperCase()+s.slice(1);
+function firstTodo(){const i=mine().findIndex(r=>r.status=='todo');return i<0?0:i}
+function draw(msg){const m=mine(),r=m[at];document.body.dataset.a=tab;
+document.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t==tab));
+const k=m.filter(x=>x.status=='keep').length,b=m.filter(x=>x.status=='bin').length;
+$('count').textContent=`${k} kept, ${b} binned, ${m.length-k-b} to go`;
+$('who').textContent=cap(tab);$('state').textContent=`${at+1} of ${m.length}`+(r.status=='keep'?', kept':r.status=='bin'?', binned':'');
+$('q').textContent=r.question;$('a').value=r.answer;$('prev').disabled=at==0;$('next').disabled=at==m.length-1;
+const v=D.voice[r.id];$('note').textContent=msg||(!r.draft&&v<.45?`The voice checker isn't convinced this sounds like ${cap(tab)}. It's only a rough guide.`:'');
+$('refnote').textContent=`Four passages ${cap(tab)} actually wrote, to jog your memory.`;
+$('ref').replaceChildren(...(D.reference[tab]||[]).map(p=>{const f=document.createElement('figure'),q=document.createElement('blockquote'),c=document.createElement('figcaption');q.textContent=p.text;c.textContent=p.book;f.append(q,c);return f}))}
+async function post(u,b){const r=await fetch(u,{method:'POST',body:JSON.stringify(b||{})}),j=await r.json();if(!r.ok)throw Error(j.error);return j}
+async function mark(status){const r=mine()[at];try{Object.assign(r,await post('/save',{id:r.id,answer:$('a').value,status}));
+const left=mine().findIndex((x,i)=>i>at&&x.status=='todo');if(left>=0){at=left;draw()}else{const f=mine().findIndex(x=>x.status=='todo');if(f>=0){at=f;draw()}else draw(`That's all of ${cap(tab)}.`)}}
+catch(e){$('note').textContent='Not saved: '+e.message+'. Is the Terminal window still open?'}}
+$('keep').onclick=()=>mark('keep');$('bin').onclick=()=>mark('bin');
+$('undo').onclick=()=>{const r=mine()[at];$('a').value=r.draft||r.answer};
+$('prev').onclick=()=>{at--;draw()};$('next').onclick=()=>{at++;draw()};
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{tab=b.dataset.t;at=firstTodo();draw()});
+$('pack').onclick=async()=>{try{const j=await post('/pack');$('note').textContent=`Packed ${j.kept} kept answers into ${j.file}, in ${j.folder}. Upload it in the notebook.`}catch(e){$('note').textContent='Could not pack: '+e.message}};
+fetch('/data').then(r=>r.json()).then(d=>{D=d;at=firstTodo();draw()});
+</script></body></html>
