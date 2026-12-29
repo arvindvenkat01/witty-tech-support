@@ -2,11 +2,15 @@
 
 And is the wittiest also the worst?
 
+[![Cartoon of Oscar Wilde in a headset turning into Mark Twain in five steps](results/wilde-to-twain.png)](https://arvindvenkat01.github.io/witty-tech-support/results/witty-tech-support.html)
+
+### [Try it: drag Wilde into Twain](https://arvindvenkat01.github.io/witty-tech-support/results/witty-tech-support.html)
+
 One question, answered by a model that slides between Oscar Wilde and Mark Twain. Lewis Carroll and Charles Dickens come next.
 
 The voices are small add-ons (LoRA adapters) trained on top of [Qwen3 8B](https://huggingface.co/Qwen/Qwen3-8B). The dial mixes them as an exact weighted sum. The project asks two things: is the halfway point funny, and at what point does the style start breaking the facts?
 
-**Status:** Wilde and Twain are trained. Open `results/witty-tech-support.html` in a browser and drag the slider. Every answer on it is the model's own, unedited.
+**Status:** Wilde and Twain are trained. [Open the slider page](https://arvindvenkat01.github.io/witty-tech-support/results/witty-tech-support.html) and drag. Every answer on it is the model's own, unedited.
 
 ## Results so far
 
